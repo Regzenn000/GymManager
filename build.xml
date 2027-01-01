@@ -1,0 +1,4 @@
+<project name="GymManager" default="run" basedir=".">
+  <target name="compile"><mkdir dir="build"/><javac srcdir="src" destdir="build" includeantruntime="false"/></target>
+  <target name="run" depends="compile"><java classname="gym.Main" classpath="build" fork="true"/></target>
+</project>
